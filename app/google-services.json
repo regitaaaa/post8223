@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1089304613430",
+    "project_id": "post8-223",
+    "storage_bucket": "post8-223.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089304613430:android:629b95dbe4c9e9dfc43e97",
+        "android_client_info": {
+          "package_name": "com.regita.post8_223"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAacEwgOOv0I0WUEfklxIsqA7dD-2Dh48w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089304613430:android:cde1dfb2f14e0e2ac43e97",
+        "android_client_info": {
+          "package_name": "com.regita.r223"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAacEwgOOv0I0WUEfklxIsqA7dD-2Dh48w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
